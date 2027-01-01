@@ -1,0 +1,6 @@
+{
+  "outputDirectory": "dist/angular-project/browser",
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
