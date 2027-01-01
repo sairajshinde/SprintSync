@@ -1,6 +1,6 @@
 div {
-  border-radius: 6px;
-  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(31, 10, 3, 0.25);
   overflow: hidden;
 }
 
@@ -8,39 +8,41 @@ button {
   display: flex;
   align-items: center;
   gap: 0.5rem;
-  padding: 0.35rem 0.5rem;
-  background-color: #c296eb;
-  color: #350f03;
-  border: none;
+  padding: 0.45rem 0.65rem;
+  background-color: #762c0a;
+  color: #f0e8da;
+  border: 1px solid #a75a38;
+  border-radius: 8px;
   font: inherit;
   cursor: pointer;
   width: 100%;
   min-width: 10rem;
   text-align: left;
+  transition: all 0.2s ease;
 }
 
 button:hover,
 button:active,
 .active {
-  background-color: #ffffff;
-  color: #c296eb;
+  background-color: #e7b97f;
+  color: #4f1904;
 }
 
 img {
   width: 2rem;
   object-fit: contain;
   border-radius: 50%;
-  box-shadow: 0 1px 8px rgba(233, 4, 4, 0.3);
+  box-shadow: 0 1px 6px rgba(31, 10, 3, 0.45);
 }
 
 span {
   margin: 0;
   padding: 0;
-  font-size: 0.8rem;
-  font-weight: normal;
+  font-size: 0.85rem;
+  font-weight: 600;
 }
-#username{
-  color: #2c2b2b;
-  font-weight: bold;
 
+#username {
+  color: inherit;
+  font-weight: bold;
 }

@@ -1,17 +1,17 @@
-/* You can add global styles to this file, and also import other style files */
+/* Warm Espresso / Coffee / Patisserie Palette: #4F1904, #762C0A, #A75A38, #F0E8DA, #E7B97F */
 * {
-    box-sizing: border-box;
-  }
-  
-  html {
-    height: 100%;
-  }
-  
-  body {
-    font-family: "Poppins", sans-serif;
-    background: radial-gradient(circle at top left, #181023, #0b0519);
-    color: #c3b3d8;
-    margin: 0;
-    padding: 0;
-    height: 100%;
-  }
+  box-sizing: border-box;
+}
+
+html {
+  height: 100%;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: radial-gradient(circle at top left, #4f1904, #1f0a03);
+  color: #f0e8da;
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+}

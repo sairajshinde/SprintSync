@@ -1,58 +1,63 @@
 article {
-    padding: 1rem;
-    color: #25113d;
-    background-color: #c09beb;
-  }
-  
-  h2 {
-    margin: 0;
-  }
-  
-  time {
-    color: #3c2c50;
-  }
-  
-  .actions {
-    text-align: right;
-    margin: 0;
-  }
-  
-  .actions button {
-    font: inherit;
-    font-size: 0.9rem;
-    cursor: pointer;
-    background-color: #c296eb;
-    font-weight: bold;
-    color: #1b1a1d;
-    border-radius: 4px;
-    padding: 0.5rem 1.5rem;
-    border: none;
-    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
-    transition: all 0.3s ease;
-  }
-  
-  .actions button:hover,
-  .actions button:active {
-    background-color: #ffffff;
-    box-shadow: 0 1px 6px rgba(0, 0, 0, 0.3);
-  }
-  p button {
-    font: inherit;
-    cursor: pointer;
-    background-color:#ffffff;
-    border-radius: 4px;
-    border: none;
-    padding: 0.35rem 0.8rem;
-    font-size: 0.9rem;
-  }
-  #duedate{
-    color: #2c2b2b;
-    font-weight: bold;
-    border-radius: 8px;
-    padding: 4px;
+  padding: 1rem;
+  border-radius: 8px;
+  color: #4f1904;
+  background-color: #f0e8da;
+  border: 1px solid #e7b97f;
+}
 
-  }
-  #summary{
-    color: #ffffff;
-    font-weight: bold;
-  }
+h2 {
+  margin: 0;
+  color: #4f1904;
+}
+
+time {
+  color: #762c0a;
+}
+
+.actions {
+  text-align: right;
+  margin: 0;
+}
+
+.actions button {
+  font: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+  background-color: #762c0a;
+  font-weight: bold;
+  color: #f0e8da;
+  border-radius: 6px;
+  padding: 0.5rem 1.4rem;
+  border: none;
+  box-shadow: 0 1px 3px rgba(31, 10, 3, 0.3);
+  transition: all 0.25s ease;
+}
+
+.actions button:hover,
+.actions button:active {
+  background-color: #4f1904;
+}
+
+p button {
+  font: inherit;
+  cursor: pointer;
+  background-color: #e7b97f;
+  color: #4f1904;
+  border-radius: 6px;
+  border: none;
+  padding: 0.35rem 0.8rem;
+  font-size: 0.9rem;
+}
+
+#duedate {
+  color: #762c0a;
+  font-weight: bold;
+  border-radius: 8px;
+  padding: 4px;
+}
+
+#summary {
+  color: #4f1904;
+  font-weight: 500;
+}
