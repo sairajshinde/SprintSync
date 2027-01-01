@@ -1,5 +1,5 @@
 .backdrop {
-  background-color: rgba(31, 10, 3, 0.85);
+  background-color: rgba(18, 35, 17, 0.85);
   position: fixed;
   top: 0;
   left: 0;
@@ -10,9 +10,9 @@
 dialog {
   width: 90%;
   max-width: 30rem;
-  background-color: #4f1904;
+  background-color: #212413;
   border-radius: 10px;
-  border: 1px solid #a75a38;
+  border: 1px solid #90844a;
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
   overflow: hidden;
   padding: 1rem;
@@ -21,14 +21,14 @@ dialog {
 
 h2 {
   margin: 0;
-  color: #e7b97f;
+  color: #ad8820;
 }
 
 label {
   display: block;
   font-weight: bold;
   font-size: 0.85rem;
-  color: #f0e8da;
+  color: #b6bbd9;
   margin-top: 0.5rem;
 }
 
@@ -38,9 +38,9 @@ textarea {
   font: inherit;
   padding: 0.4rem 0.5rem;
   border-radius: 6px;
-  border: 1px solid #a75a38;
-  background-color: #f0e8da;
-  color: #4f1904;
+  border: 1px solid #90844a;
+  background-color: #b6bbd9;
+  color: #122311;
 }
 
 .actions {
@@ -60,17 +60,17 @@ button {
 }
 
 button[type="button"] {
-  color: #e7b97f;
+  color: #b6bbd9;
 }
 
 button[type="button"]:hover,
 button[type="button"]:active {
-  color: #f0e8da;
+  color: #e6e8f2;
 }
 
 button[type="submit"] {
-  background-color: #e7b97f;
-  color: #4f1904;
+  background-color: #ad8820;
+  color: #122311;
   font-weight: bold;
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
   transition: all 0.25s ease;
@@ -78,7 +78,7 @@ button[type="submit"] {
 
 button[type="submit"]:hover,
 button[type="submit"]:active {
-  background-color: #f0e8da;
+  background-color: #b6bbd9;
 }
 
 @media (min-width: 768px) {

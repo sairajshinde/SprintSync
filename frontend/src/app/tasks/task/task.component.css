@@ -1,18 +1,18 @@
 article {
   padding: 1rem;
   border-radius: 8px;
-  color: #4f1904;
-  background-color: #f0e8da;
-  border: 1px solid #e7b97f;
+  color: #212413;
+  background-color: #b6bbd9;
+  border: 1px solid #90844a;
 }
 
 h2 {
   margin: 0;
-  color: #4f1904;
+  color: #122311;
 }
 
 time {
-  color: #762c0a;
+  color: #444f24;
 }
 
 .actions {
@@ -24,26 +24,26 @@ time {
   font: inherit;
   font-size: 0.9rem;
   cursor: pointer;
-  background-color: #762c0a;
+  background-color: #444f24;
   font-weight: bold;
-  color: #f0e8da;
+  color: #e6e8f2;
   border-radius: 6px;
   padding: 0.5rem 1.4rem;
   border: none;
-  box-shadow: 0 1px 3px rgba(31, 10, 3, 0.3);
+  box-shadow: 0 1px 3px rgba(18, 35, 17, 0.35);
   transition: all 0.25s ease;
 }
 
 .actions button:hover,
 .actions button:active {
-  background-color: #4f1904;
+  background-color: #122311;
 }
 
 p button {
   font: inherit;
   cursor: pointer;
-  background-color: #e7b97f;
-  color: #4f1904;
+  background-color: #ad8820;
+  color: #122311;
   border-radius: 6px;
   border: none;
   padding: 0.35rem 0.8rem;
@@ -51,13 +51,13 @@ p button {
 }
 
 #duedate {
-  color: #762c0a;
+  color: #444f24;
   font-weight: bold;
   border-radius: 8px;
   padding: 4px;
 }
 
 #summary {
-  color: #4f1904;
+  color: #212413;
   font-weight: 500;
 }

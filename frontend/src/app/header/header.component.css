@@ -7,14 +7,14 @@ header {
   max-width: 50rem;
   margin: 0 auto 2rem auto;
   text-align: center;
-  background: linear-gradient(to bottom, #762c0a, #4f1904);
-  color: #f0e8da;
+  background: linear-gradient(to bottom, #444f24, #212413);
+  color: #e6e8f2;
   padding: 1rem;
   border-bottom-right-radius: 12px;
   border-bottom-left-radius: 12px;
-  border: 1px solid #a75a38;
+  border: 1px solid #90844a;
   border-top: none;
-  box-shadow: 0 4px 18px rgba(31, 10, 3, 0.55);
+  box-shadow: 0 4px 18px rgba(18, 35, 17, 0.6);
 }
 
 img {
@@ -26,13 +26,13 @@ h1 {
   font-size: 1.25rem;
   margin: 0;
   padding: 0;
-  color: #e7b97f;
+  color: #ad8820;
 }
 
 p {
   margin: 0;
   font-size: 0.85rem;
-  color: #f0e8da;
+  color: #b6bbd9;
   text-wrap: balance;
 }
 

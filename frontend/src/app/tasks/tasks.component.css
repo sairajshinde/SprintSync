@@ -3,8 +3,8 @@
   border-radius: 10px;
   max-height: 60vh;
   overflow: auto;
-  background-color: #331103;
-  border: 1px solid #762c0a;
+  background-color: #212413;
+  border: 1px solid #444f24;
 }
 
 header {
@@ -19,7 +19,7 @@ h2 {
   margin: 0;
   font-size: 1rem;
   width: 60%;
-  color: #f0e8da;
+  color: #e6e8f2;
   text-wrap: balance;
 }
 
@@ -31,8 +31,8 @@ menu {
 menu button {
   font: inherit;
   cursor: pointer;
-  background-color: #e7b97f;
-  color: #4f1904;
+  background-color: #ad8820;
+  color: #122311;
   border-radius: 6px;
   border: none;
   padding: 0.45rem 0.95rem;
@@ -41,7 +41,7 @@ menu button {
 
 menu button:hover,
 menu button:active {
-  background-color: #f0e8da;
+  background-color: #b6bbd9;
 }
 
 ul {
@@ -66,6 +66,6 @@ ul {
 }
 
 #username {
-  color: #e7b97f;
+  color: #ad8820;
   font-weight: bold;
 }
