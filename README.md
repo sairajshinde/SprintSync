@@ -1,32 +1,38 @@
-# AngularProject
+# SprintSync
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 18.0.6.
+Team task and sprint management monorepo combining an **Angular 18 + TypeScript** client (`frontend/`) with a **Node.js + Express + TypeScript + MongoDB** REST API (`backend/`).
 
-## Development server
+## Architecture
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+```mermaid
+flowchart LR
+    User["Team Member / Admin"]
+    FE["Frontend (Angular 18 + TypeScript)"]
+    API["API (Express + TypeScript)"]
+    DB[("MongoDB 7 / Atlas")]
 
-## Code scaffolding
+    User --> FE --> API --> DB
+```
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+## Features
 
-## Build
+- JWT access + HTTP-only refresh token rotation, Zod validation, Pino logging, Swagger UI (`/api-docs`), and active `/api/health`
+- Assignee-scoped task views, priority tags (`low`, `medium`, `high`), status workflow (`todo`, `in_progress`, `done`), and due dates
+- Fixed `TasksService` persistence (proper `crypto.randomUUID()` IDs and `localStorage` sync)
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+## Demo Credentials
 
-## Running unit tests
+After running `npm run seed` in `backend/`:
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+| Role | Email | Password |
+| :--- | :--- | :--- |
+| Admin | `admin@sprintsync.io` | `Password123!` |
+| Member | `member@sprintsync.io` | `Password123!` |
 
-## Running end-to-end tests
+## Local Setup
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
-
-## Further help
-
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
-"# Angular-Project" 
-
-## UI of the Project
-![image](https://github.com/sairajshinde/TaskManager/assets/91052365/f32a4362-d1ab-4fcd-9a4e-360ca396318f)
-
+```bash
+docker compose up -d mongo
+cd backend && cp .env.example .env && npm install && npm run seed && npm run dev
+cd ../frontend && cp .env.example .env && npm install && npm start
+```
